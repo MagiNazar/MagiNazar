@@ -1,4 +1,4 @@
-# Hi, I’m MagiNazar
+# Hi, I’m Nazar
 
 I’m learning machine learning engineering by building a local AI lab on a Windows PC with 12 GB of GPU memory.
 
