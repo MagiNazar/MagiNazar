@@ -24,7 +24,7 @@ Ephemera is an independent Windows client that does just that. It starts in read
 
 ## [Lumi Launcher](https://github.com/MagiNazar/lumi-launcher)
 
-<img align="right" src="https://raw.githubusercontent.com/MagiNazar/lumi-launcher/f3966772a3cbb55443d0d84178bba41acb9467a8/docs/howl.png" width="120" alt="Lumi the silver wolf pup howling">
+<a href="https://github.com/MagiNazar/lumi-launcher"><img align="right" src="https://raw.githubusercontent.com/MagiNazar/lumi-launcher/f3966772a3cbb55443d0d84178bba41acb9467a8/docs/howl.png" width="120" alt="Lumi the silver wolf pup howling"></a>
 
 I wanted a little more personality in the way I interact with ChatGPT on my phone. Enter Lumi, a silver wolf pup who lives on your screen and brings up ChatGPT with a tap.
 
