@@ -1,17 +1,21 @@
 # Hi, I’m Nazar
 
-I’m learning machine learning engineering by building a local AI lab on a Windows PC with 12 GB of GPU memory.
+I’m studying machine learning engineering by building tools and running experiments on my Windows PC. I’m especially interested in what local language models can do with 12 GB of GPU memory.
 
-## How much context can I actually use?
+## [Local AI Lab](https://github.com/MagiNazar/local-ai-lab)
 
-I’ve configured four models in Ollama with context windows ranging from 8K to 64K tokens. The setting is easy to change. The interesting question is how much text each model can handle before responses slow down or it starts missing details.
+How much slower does a model get when you give it four times as much text? Can it still find one detail buried in the middle?
 
-My next project is a Python benchmark. I’ll put a known fact at different positions in a long document, ask the same question, and record whether the model finds it, how long it takes to answer, and how much GPU memory it uses.
+I’m using a Python benchmark to test that on an RTX 4070. In the [first Hermes 3 pilot](https://github.com/MagiNazar/local-ai-lab/blob/main/results/hermes-pilot.md), the model found **29 of 30** crate labels and correctly reported all **10 missing records**. When the input grew from about 1,000 to 4,000 tokens, the median wait for the first visible text rose from **0.25 to 0.96 seconds**.
 
-## What I’ve built so far
+The one miss was in the middle of a longer prompt. I’d like to repeat the experiment with different labels to see whether that pattern holds.
 
-- Connected local language models to Open WebUI for everyday chat.
-- Added text-to-speech with Kokoro running in Docker.
-- Set up a separate image generation workflow with reForge and NoobAI-XL.
+## [Ephemera](https://github.com/MagiNazar/ephemera)
 
-I’m using this project to practice Python, Git, and experimental design. I’ll share results here once I can reproduce them.
+I wanted to ask Codex follow-up questions without adding another conversation to my saved threads. Ephemera is an independent Windows client that does just that. It starts in read-only mode and lets you stream replies, switch models and start a fresh session.
+
+[Get Ephemera v0.2.0 for Windows](https://github.com/MagiNazar/ephemera/releases/tag/v0.2.0) · [How sessions and permissions work](https://github.com/MagiNazar/ephemera#privacy-and-permissions)
+
+## How I work
+
+I use Python, Git, Ollama, Open WebUI and Docker. I work with AI assistants on code, debugging and documentation, then test the results on my own machine. Each project documents how I used those tools.
