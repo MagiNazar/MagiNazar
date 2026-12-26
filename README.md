@@ -18,6 +18,16 @@ Ephemera is an independent Windows client that does just that. It starts in read
 
 [Get Ephemera v0.2.0 for Windows](https://github.com/MagiNazar/ephemera/releases/tag/v0.2.0) · [How sessions and permissions work](https://github.com/MagiNazar/ephemera#privacy-and-permissions)
 
+## [Lumi Launcher](https://github.com/MagiNazar/lumi-launcher)
+
+<img align="right" src="https://raw.githubusercontent.com/MagiNazar/lumi-launcher/main/docs/howl.gif" width="120" alt="Lumi the silver wolf pup howling">
+
+I wanted a little more personality in the way I interact with ChatGPT on my phone. Enter Lumi, a silver wolf pup who lives on your screen and brings up ChatGPT with a tap.
+
+Lumi is a lightweight Android companion that floats above other apps, complete with her own animations and expressions. She requires no internet access, collects no personal data, and can't read your conversations.
+
+<br clear="right">
+
 ## Nazar Analytics · In Planning
 
 I’m designing a free, privacy-focused portfolio analytics app to answer a question I’ve had as an investor. How could I use my next contribution to bring my portfolio closer to my target allocations?
