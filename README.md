@@ -10,13 +10,17 @@ I’m using a Python benchmark to test that on an RTX 4070. In the [first Hermes
 
 The one miss was in the middle of a longer prompt. I’d like to repeat the experiment with different labels to see whether that pattern holds.
 
-## [Ephemera <img src="https://raw.githubusercontent.com/MagiNazar/ephemera/main/assets/quill.png" width="36" align="absmiddle" alt="">](https://github.com/MagiNazar/ephemera)
+## [Ephemera](https://github.com/MagiNazar/ephemera)
+
+<a href="https://github.com/MagiNazar/ephemera"><img align="right" src="assets/ephemera.svg" width="120" alt="Silver quill with flickering blue flames"></a>
 
 I appreciate ChatGPT’s Temporary Chat feature, & wanted the equivalent in Codex — the ability to have a conversation, work through an idea, and move on without the app retaining the exchange. A space to explore concepts, ask questions, and experiment freely.
 
 Ephemera is an independent Windows client that does just that. It starts in read-only mode and lets you stream replies, switch models and start a fresh session.
 
 [Get Ephemera v0.2.0 for Windows](https://github.com/MagiNazar/ephemera/releases/tag/v0.2.0) · [How sessions and permissions work](https://github.com/MagiNazar/ephemera#privacy-and-permissions)
+
+<br clear="right">
 
 ## [Lumi Launcher](https://github.com/MagiNazar/lumi-launcher)
 
