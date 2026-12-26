@@ -10,7 +10,7 @@ I’m using a Python benchmark to test that on an RTX 4070. In the [first Hermes
 
 The one miss was in the middle of a longer prompt. I’d like to repeat the experiment with different labels to see whether that pattern holds.
 
-## [Ephemera](https://github.com/MagiNazar/ephemera)
+## [Ephemera <img src="https://raw.githubusercontent.com/MagiNazar/ephemera/main/assets/quill.png" width="36" align="absmiddle" alt="">](https://github.com/MagiNazar/ephemera)
 
 I appreciate ChatGPT’s Temporary Chat feature, & wanted the equivalent in Codex — the ability to have a conversation, work through an idea, and move on without the app retaining the exchange. A space to explore concepts, ask questions, and experiment freely.
 
