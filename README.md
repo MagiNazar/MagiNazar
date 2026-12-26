@@ -12,7 +12,7 @@ The one miss was in the middle of a longer prompt. I’d like to repeat the expe
 
 ## [Ephemera](https://github.com/MagiNazar/ephemera)
 
-<a href="https://github.com/MagiNazar/ephemera"><img align="right" src="https://raw.githubusercontent.com/MagiNazar/MagiNazar/90d7bf591931cc96d91eaad6e39948abf41ce0a6/assets/ephemera.svg" width="120" alt="Silver quill with flickering blue flames"></a>
+<a href="https://github.com/MagiNazar/ephemera"><img align="right" src="https://maginazar.github.io/MagiNazar/ephemera/quill.svg" width="120" alt="Silver quill with flickering blue flames"></a>
 
 I appreciate ChatGPT’s Temporary Chat feature, & wanted the equivalent in Codex — the ability to have a conversation, work through an idea, and move on without the app retaining the exchange. A space to explore concepts, ask questions, and experiment freely.
 
@@ -24,7 +24,7 @@ Ephemera is an independent Windows client that does just that. It starts in read
 
 ## [Lumi Launcher](https://github.com/MagiNazar/lumi-launcher)
 
-<a href="https://github.com/MagiNazar/lumi-launcher"><img align="right" src="https://raw.githubusercontent.com/MagiNazar/lumi-launcher/f3966772a3cbb55443d0d84178bba41acb9467a8/docs/howl.png" width="120" alt="Lumi the silver wolf pup howling"></a>
+<a href="https://github.com/MagiNazar/lumi-launcher"><img align="right" src="https://maginazar.github.io/MagiNazar/lumi/howl.png" width="120" alt="Lumi the silver wolf pup howling"></a>
 
 I wanted a little more personality in the way I interact with ChatGPT on my phone. Enter Lumi, a silver wolf pup who lives on your screen and brings up ChatGPT with a tap.
 
