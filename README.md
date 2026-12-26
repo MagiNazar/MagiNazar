@@ -12,7 +12,9 @@ The one miss was in the middle of a longer prompt. I’d like to repeat the expe
 
 ## [Ephemera](https://github.com/MagiNazar/ephemera)
 
-I wanted to ask Codex follow-up questions without adding another conversation to my saved threads. Ephemera is an independent Windows client that does just that. It starts in read-only mode and lets you stream replies, switch models and start a fresh session.
+I appreciate ChatGPT’s Temporary Chat feature, & wanted the equivalent in Codex — the ability to have a conversation, work through an idea, and move on without the app retaining the exchange. A space to explore concepts, ask questions, and experiment freely.
+
+Ephemera is an independent Windows client that does just that. It starts in read-only mode and lets you stream replies, switch models and start a fresh session.
 
 [Get Ephemera v0.2.0 for Windows](https://github.com/MagiNazar/ephemera/releases/tag/v0.2.0) · [How sessions and permissions work](https://github.com/MagiNazar/ephemera#privacy-and-permissions)
 
