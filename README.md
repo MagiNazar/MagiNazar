@@ -1,6 +1,6 @@
 # Hi, I’m Nazar
 
-I’m studying machine learning engineering by building tools and running experiments on my Windows PC. I’m especially interested in what local language models can do with 12 GB of GPU memory.
+I’m studying machine learning engineering and building my skills in software development and data analytics through hands-on projects on my Windows PC. I’m especially interested in what local language models can do with 12 GB of GPU memory.
 
 ## [Local AI Lab](https://github.com/MagiNazar/local-ai-lab)
 
@@ -15,6 +15,12 @@ The one miss was in the middle of a longer prompt. I’d like to repeat the expe
 I wanted to ask Codex follow-up questions without adding another conversation to my saved threads. Ephemera is an independent Windows client that does just that. It starts in read-only mode and lets you stream replies, switch models and start a fresh session.
 
 [Get Ephemera v0.2.0 for Windows](https://github.com/MagiNazar/ephemera/releases/tag/v0.2.0) · [How sessions and permissions work](https://github.com/MagiNazar/ephemera#privacy-and-permissions)
+
+## Nazar Analytics · In Planning
+
+I’m designing a free, privacy-focused portfolio analytics app to answer a question I’ve had as an investor. How could I use my next contribution to bring my portfolio closer to my target allocations?
+
+I plan to make the app work offline without a brokerage login, keep balances on your device and show the math behind each estimate.
 
 ## How I work
 
