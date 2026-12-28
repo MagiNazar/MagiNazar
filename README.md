@@ -38,6 +38,10 @@ I’m designing a free, privacy-focused portfolio analytics app to answer a ques
 
 I plan to make the app work offline without a brokerage login, keep balances on your device and show the math behind each estimate.
 
+## Media Organization Game · Concept
+
+What if sorting through your camera roll felt like tending a little garden? I’m exploring an offline game where organizing photos and videos helps your garden grow. Saving a favorite would be worth just as much as clearing out a duplicate, and your media would stay on your device.
+
 ## How I work
 
 I use Python, Git, Ollama, Open WebUI and Docker. I work with AI assistants on code, debugging and documentation, then test the results on my own machine. Each project documents how I used those tools.
