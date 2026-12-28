@@ -24,9 +24,9 @@ Ephemera is an independent Windows client that does just that. It starts in read
 
 ## [Tishari Launcher](https://github.com/MagiNazar/tishari-launcher)
 
-<a href="https://github.com/MagiNazar/tishari-launcher"><img align="right" src="https://maginazar.github.io/MagiNazar/lumi/howl.png" width="120" alt="Tish the silver wolf pup howling"></a>
+<a href="https://github.com/MagiNazar/tishari-launcher"><img align="right" src="https://maginazar.github.io/MagiNazar/lumi/howl.png" width="120" alt="Tisha the silver wolf pup howling"></a>
 
-I wanted a little more personality in the way I interact with ChatGPT on my phone. Enter Tish, a silver wolf pup who lives on your screen and opens ChatGPT with a double tap.
+I wanted a little more personality in the way I interact with ChatGPT on my phone. Enter Tisha, a silver wolf pup who lives on your screen and opens ChatGPT with a double tap.
 
 Tishari Launcher is a lightweight Android companion that floats above other apps, complete with her own animations and expressions. The current release candidate (still labeled Lumi Launcher) requires no internet access, collects no personal data, and can't read your conversations.
 
