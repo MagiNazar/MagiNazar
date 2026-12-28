@@ -38,9 +38,9 @@ I’m designing a free, privacy-focused portfolio analytics app to answer a ques
 
 I plan to make the app work offline without a brokerage login, keep balances on your device and show the math behind each estimate.
 
-## Media Organization Game · Concept
+## [Media Organizer](https://github.com/MagiNazar/media-organizer) · Android alpha
 
-What if sorting through your camera roll felt like tending a little garden? I’m exploring an offline game where organizing photos and videos helps your garden grow. Saving a favorite would be worth just as much as clearing out a duplicate, and your media would stay on your device.
+What if you could turn a few spare minutes into a game of rediscovering your camera roll? I’m building an offline Android app with short swipe challenges and side-by-side comparisons of similar photos. Keeping a favorite counts just as much as clearing out a duplicate. The app does its comparisons on your phone and saves no review history.
 
 ## How I work
 
