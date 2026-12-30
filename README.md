@@ -2,11 +2,11 @@
 
 I’m studying machine learning engineering and building my skills in software development and data analytics through hands-on projects on my Windows PC. I’m especially interested in what local language models can do with 12 GB of GPU memory.
 
-## [Local AI Lab](https://github.com/MagiNazar/local-ai-lab)
+## Local AI Lab
 
 How much slower does a model get when you give it four times as much text? Can it still find one detail buried in the middle?
 
-I’m using a Python benchmark to test that on an RTX 4070. In the [first Hermes 3 pilot](https://github.com/MagiNazar/local-ai-lab/blob/main/results/hermes-pilot.md), the model found **29 of 30** crate labels and correctly reported all **10 missing records**. When the input grew from about 1,000 to 4,000 tokens, the median wait for the first visible text rose from **0.25 to 0.96 seconds**.
+I’m using a Python benchmark to test that on an RTX 4070. In the first Hermes 3 pilot, the model found **29 of 30** crate labels and correctly reported all **10 missing records**. When the input grew from about 1,000 to 4,000 tokens, the median wait for the first visible text rose from **0.25 to 0.96 seconds**.
 
 The one miss was in the middle of a longer prompt. I’d like to repeat the experiment with different labels to see whether that pattern holds.
 
@@ -41,6 +41,15 @@ I plan to make the app work offline without a brokerage login, keep balances on 
 ## [Media Organizer](https://github.com/MagiNazar/media-organizer) · Android alpha
 
 What if you could turn a few spare minutes into a game of rediscovering your camera roll? I’m building an offline Android app with short swipe challenges and side-by-side comparisons of similar photos. Keeping a favorite counts just as much as clearing out a duplicate. The app does its comparisons on your phone and saves no review history.
+
+## Technical experience
+
+| Project | Engineering I’ve worked on |
+| --- | --- |
+| [Local AI Lab](#local-ai-lab) | Measuring retrieval accuracy and time to first visible text as prompts grow. |
+| [Ephemera](https://github.com/MagiNazar/ephemera#engineering-highlights) | Streaming replies into a Python desktop UI and checking session permissions before sending a prompt. |
+| [Tishari Launcher](https://github.com/MagiNazar/tishari-launcher#engineering-highlights) | Recognizing touch gestures and testing Android animation behavior with simulated strokes. |
+| [Media Organizer](https://github.com/MagiNazar/media-organizer#engineering-highlights) | On-device photo comparison and CI/CD with GitHub Actions, from emulator tests to Android trial releases. |
 
 ## How I work
 
