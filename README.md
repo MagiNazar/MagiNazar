@@ -6,11 +6,11 @@ I’m studying machine learning engineering and building my skills in software d
 
 <a href="https://github.com/MagiNazar/ephemera"><img align="right" src="https://maginazar.github.io/MagiNazar/ephemera/quill.svg" width="120" alt="Silver quill with flickering blue flames"></a>
 
-I appreciate ChatGPT’s Temporary Chat feature, & wanted the equivalent in Codex — the ability to have a conversation, work through an idea, and move on without the app retaining the exchange. A space to explore concepts, ask questions, and experiment freely.
+I built Ephemera because I wanted to explore an idea with Codex without keeping a saved conversation. It’s grown into a local-first Windows workspace where I can assign different models to analyze a project, draft code and review it.
 
-Ephemera is an independent Windows client that does just that. It starts in read-only mode and lets you stream replies, switch models and start a fresh session.
+The preview also lets Codex coordinate local specialists. I write a separate online brief, then edit or withhold each local report before it goes back to Codex.
 
-[Get Ephemera v0.2.0 for Windows](https://github.com/MagiNazar/ephemera/releases/tag/v0.2.0) · [How sessions and permissions work](https://github.com/MagiNazar/ephemera#privacy-and-permissions)
+[Stable Windows release · v0.2.0](https://github.com/MagiNazar/ephemera/releases/tag/v0.2.0) · [Try the v0.5.0 preview](https://github.com/MagiNazar/ephemera#run-on-windows) · [What six configurations missed](https://github.com/MagiNazar/ephemera#engineering-findings)
 
 <br clear="right">
 
@@ -50,7 +50,7 @@ I’m designing an original turn-based tactical RPG set in a fantasy world where
 
 | Project | Engineering I’ve worked on |
 | --- | --- |
-| [Ephemera](https://github.com/MagiNazar/ephemera#engineering-highlights) | Streaming replies into a Python desktop UI and checking session permissions before sending a prompt. |
+| [Ephemera](https://github.com/MagiNazar/ephemera#engineering-highlights) | Coordinating local agents, connecting them to Codex with human review before sharing, and benchmarking code generation and review. |
 | [Tishari Launcher](https://github.com/MagiNazar/tishari-launcher#engineering-highlights) | Recognizing touch gestures and testing Android animation behavior with simulated strokes. |
 | [Media Organizer](https://github.com/MagiNazar/media-organizer#engineering-highlights) | On-device photo comparison and CI/CD with GitHub Actions, from emulator tests to Android trial releases. |
 | [Local AI Lab](#local-ai-lab) | Measuring retrieval accuracy and time to first visible text as prompts grow. |
