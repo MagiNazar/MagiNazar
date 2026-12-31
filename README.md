@@ -1,6 +1,6 @@
 # Hi, I’m Nazar
 
-I’m studying machine learning engineering and building my skills in software development and data analytics through hands-on projects on my Windows PC. I’m especially interested in what local language models can do with 12 GB of GPU memory.
+I’m studying machine learning engineering and building my skills in software development and data analytics through hands-on projects on my Windows PC. I’m especially interested in how to tell when a local AI system is fast enough, accurate enough and worth trusting for a particular task.
 
 ## [Ephemera](https://github.com/MagiNazar/ephemera)
 
@@ -36,11 +36,13 @@ I plan to make the app work offline without a brokerage login, keep balances on 
 
 ## Local AI Lab
 
-How much slower does a model get when you give it four times as much text? Can it still find one detail buried in the middle?
+I’m using my own PC as a machine learning engineering lab. My goal is to follow a request from the Python code that sends it to the model running on my GPU, explain where the time and memory go, and design a test that tells me whether a change actually helped.
 
-I’m using a Python benchmark to test that on an RTX 4070. In the first Hermes 3 pilot, the model found **29 of 30** crate labels and correctly reported all **10 missing records**. When the input grew from about 1,000 to 4,000 tokens, the median wait for the first visible text rose from **0.25 to 0.96 seconds**.
+**What I’ve built.** I set up local inference with Ollama and Open WebUI. With AI assistance, I built a Python benchmark that hides a fact at different positions in a document or leaves it out entirely. I can replay a run and check the scoring against the answer key without running the model again.
 
-The one miss was in the middle of a longer prompt. I’d like to repeat the experiment with different labels to see whether that pattern holds.
+**What I’ve learned.** In a 40-question pilot, the model found **29 of 30** labels and correctly reported **all 10** missing records. Quadrupling the input from roughly 1,000 to 4,000 tokens nearly quadrupled the median wait for the first visible text, from **0.25 to 0.96 seconds**. The only miss was in the middle of a longer prompt. I want to repeat the test with new labels and compare models on identical inputs before drawing conclusions about position.
+
+**What I’m learning next.** I want to build a document Q&A system and find out where it fails. Does keyword search or embedding search put the right passage in the top three results? Once the model has that passage, can it cite the evidence accurately? When the evidence is missing, will it say so?
 
 ## Tactical RPG · In Design
 
@@ -53,7 +55,7 @@ I’m designing an original turn-based tactical RPG set in a fantasy world where
 | [Ephemera](https://github.com/MagiNazar/ephemera#engineering-highlights) | Coordinating local agents, connecting them to Codex with human review before sharing, and benchmarking code generation and review. |
 | [Tishari Launcher](https://github.com/MagiNazar/tishari-launcher#engineering-highlights) | Recognizing touch gestures and testing Android animation behavior with simulated strokes. |
 | [Media Organizer](https://github.com/MagiNazar/media-organizer#engineering-highlights) | On-device photo comparison and CI/CD with GitHub Actions, from emulator tests to Android trial releases. |
-| [Local AI Lab](#local-ai-lab) | Measuring retrieval accuracy and time to first visible text as prompts grow. |
+| [Local AI Lab](#local-ai-lab) | Running local inference with Ollama, designing controlled Python experiments, measuring response latency and replaying saved trials to verify scores. |
 
 ## How I work
 
