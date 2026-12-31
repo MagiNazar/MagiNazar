@@ -16,7 +16,7 @@ Ephemera is an independent Windows client that does just that. It starts in read
 
 ## [Tishari Launcher](https://github.com/MagiNazar/tishari-launcher)
 
-<a href="https://github.com/MagiNazar/tishari-launcher"><img align="right" src="https://maginazar.github.io/MagiNazar/lumi/howl.png" width="120" alt="Tisha the silver wolf pup howling"></a>
+<a href="https://github.com/MagiNazar/tishari-launcher"><img align="right" src="https://raw.githubusercontent.com/MagiNazar/tishari-launcher/main/docs/howl.png" width="120" alt="Tisha the silver wolf pup howling"></a>
 
 I wanted a little more personality in the way I interact with ChatGPT on my phone. Enter Tisha, a silver wolf pup who lives on your screen and opens ChatGPT with a double tap.
 
